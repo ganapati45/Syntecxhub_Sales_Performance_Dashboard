@@ -1,0 +1,34 @@
+// Table name assumed: Orders
+// Create the date table with Modeling > New table.
+DateTable =
+ADDCOLUMNS (
+    CALENDAR ( MIN ( Orders[Order Date] ), MAX ( Orders[Order Date] ) ),
+    "Year", YEAR ( [Date] ),
+    "Month Number", MONTH ( [Date] ),
+    "Month Name", FORMAT ( [Date], "MMM" ),
+    "Year-Month", FORMAT ( [Date], "YYYY-MM" ),
+    "Month Sort", YEAR ( [Date] ) * 100 + MONTH ( [Date] ),
+    "Quarter", "Q" & FORMAT ( [Date], "Q" )
+)
+
+// Create each item below as a separate measure (Modeling > New measure).
+Total Sales = SUM ( Orders[Sales] )
+
+Total Profit = SUM ( Orders[Profit] )
+
+Total Orders = DISTINCTCOUNT ( Orders[Order ID] )
+
+Total Quantity = SUM ( Orders[Quantity] )
+
+Profit Margin = DIVIDE ( [Total Profit], [Total Sales], 0 )
+
+Sales Previous Year = CALCULATE ( [Total Sales], SAMEPERIODLASTYEAR ( DateTable[Date] ) )
+
+Sales YoY Growth = DIVIDE ( [Total Sales] - [Sales Previous Year], [Sales Previous Year] )
+
+// Model setup:
+// 1. Relate DateTable[Date] (one) to Orders[Order Date] (many).
+// 2. Mark DateTable as the date table using DateTable[Date].
+// 3. Sort DateTable[Month Name] by DateTable[Month Number].
+// 4. Format Profit Margin and Sales YoY Growth as percentages.
+// 5. Format Total Sales and Total Profit as USD currency.

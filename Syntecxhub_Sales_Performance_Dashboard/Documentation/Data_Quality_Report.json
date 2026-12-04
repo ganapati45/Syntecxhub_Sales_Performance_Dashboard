@@ -1,0 +1,51 @@
+{
+  "dataset_name": "Synthetic Retail Sales Demonstration Dataset",
+  "data_disclosure": "Synthetic demonstration data, not actual Syntecxhub data or real customer transactions.",
+  "currency": "USD",
+  "raw_rows": 8672,
+  "clean_rows": 8668,
+  "exact_duplicate_rows_removed": 4,
+  "columns": 28,
+  "missing_values_after_cleaning": 0,
+  "missing_values_by_column_after_cleaning": {
+    "Row ID": 0,
+    "Order ID": 0,
+    "Order Date": 0,
+    "Ship Date": 0,
+    "Ship Mode": 0,
+    "Customer ID": 0,
+    "Customer Name": 0,
+    "Segment": 0,
+    "Country": 0,
+    "City": 0,
+    "State": 0,
+    "Postal Code": 0,
+    "Region": 0,
+    "Product ID": 0,
+    "Category": 0,
+    "Sub-Category": 0,
+    "Product Name": 0,
+    "Sales": 0,
+    "Quantity": 0,
+    "Discount": 0,
+    "Profit": 0,
+    "Year": 0,
+    "Quarter": 0,
+    "Month Number": 0,
+    "Month Name": 0,
+    "Year-Month": 0,
+    "Profit Margin": 0,
+    "Discount Band": 0
+  },
+  "date_coverage": {
+    "start": "2014-01-01",
+    "end": "2017-12-31"
+  },
+  "distinct_orders": 5200,
+  "distinct_customers": 847,
+  "cleaning_notes": [
+    "Four exact duplicate rows were removed from the raw demonstration file.",
+    "The cleaned dataset has no missing values.",
+    "No Order ID duplicates were removed because one order can contain multiple product rows."
+  ]
+}
