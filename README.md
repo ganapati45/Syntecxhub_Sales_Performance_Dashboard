@@ -63,11 +63,13 @@ The project uses two datasets:
 | Total Sales | $4,907,003.25 |
 | Total Profit | $487,927.34 |
 | Profit Margin | 9.94% |
+| Sales Growth Rate | 16.38%* |
 | Unique Orders | 5,200 |
 | Units Sold | 34,393 |
 | Total Customers | 847 |
 
 *Values are calculated from the synthetic demonstration dataset.*
+*Sales Growth Rate is calculated dynamically in Power BI based on the selected year and filters. The displayed 16.38% is the value from the current report state, not a universal result.*
 
 ## 7. Dashboard Features
 
@@ -91,7 +93,7 @@ The project also includes a native Power BI report created using Power BI Deskto
 
 Dashboard features include:
 
-- Six KPI cards: Total Sales, Total Profit, Profit Margin, Total Orders, Total Quantity, and Total Customers.
+- Seven KPI cards: Total Sales, Total Profit, Profit Margin, Sales Growth Rate, Total Orders, Total Quantity, and Total Customers.
 - Monthly Sales Trend.
 - Sales by Region.
 - Sales and Profit by Category.
